@@ -56,6 +56,14 @@ Short aliases for everyday commands. Install them all globally with `sh simple-a
 | `git shapm` | `stash push --staged -m` (same, with a message) | `git shapm "WIP"` |
 | `git git` | `git` (so a doubled `git git st` still works) | `git git st` |
 
+## ⚙️ Settings
+
+Global Git settings (not aliases). Apply them all with `sh settings.txt`, or copy the lines you want from [settings.txt](settings.txt).
+
+| Setting | What it does |
+|---------|--------------|
+| `pull.rebase true` | `git pull` rebases your local commits on top of the remote branch instead of creating a merge commit |
+
 # Setting Up
 
 To use these commands, you can either:
