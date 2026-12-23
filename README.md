@@ -54,6 +54,8 @@ Short aliases for everyday commands. Install them all globally with `sh simple-a
 | `git sh` | `stash` | `git sh pop` |
 | `git sha` | `stash push --staged` (stash only staged changes; git 2.35+) | `git sha` |
 | `git shapm` | `stash push --staged -m` (same, with a message) | `git shapm "WIP"` |
+| `git shp` | `stash pop` | `git shp` |
+| `git shl` | `stash list` | `git shl` |
 | `git git` | `git` (so a doubled `git git st` still works) | `git git st` |
 
 ## ⚙️ Settings
