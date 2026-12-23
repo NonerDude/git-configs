@@ -69,8 +69,8 @@ Clone the repository locally and manually add the aliases to your Git config. He
 
 1.	Clone the repo:
    
-		git clone https://github.com/NonerDude/custom-git-commands.git
-		cd custom-git-commands
+		git clone https://github.com/NonerDude/git-configs.git
+		cd git-configs
 2.	Open any .sh file from the bash-scripts/ folder (e.g., fast-checkout.sh), and manually add it to your Git config. For example, to set up the fast-checkout command:
    
 		git config --global alias.chf '!bash path/to/fast-checkout.sh'
